@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>地獄おみくじ</title>
+
+  <!-- CSS（明示パス） -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="warning">
+    ⚠️ 警告<br>
+    1日を不幸にしたくなければ、今すぐこのサイトを閉じてください。<br>
+    <span>このおみくじは1日1回しか引けません。</span>
+  </div>
+
+  <main class="container">
+    <h1>地獄おみくじ</h1>
+
+    <p class="subtitle">
+      ※本日の運勢は1回のみ確定します<br>
+      ※音が出ます（ミュート推奨）
+    </p>
+
+    <div id="result">まだ引いていません</div>
+
+    <button id="draw">引く</button>
+  </main>
+
+  <!-- audio（body内） -->
+  <audio id="hellSound" preload="auto">
+    <source src="./sound/hell.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- JS（最後） -->
+  <script src="./script.js"></script>
+</body>
+</html>
